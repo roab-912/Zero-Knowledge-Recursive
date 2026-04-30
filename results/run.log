@@ -1,0 +1,195 @@
+
+=== N = 1    [1 warmup + 10 measured] ===
+  [mode 1] 1 independent step-proofs per batch
+    · warmup 1/1 (0.336s prove)
+    · run    1/10 (prove=0.322s verify=0.286s)
+    · run    2/10 (prove=0.333s verify=0.287s)
+    · run    3/10 (prove=0.325s verify=0.285s)
+    · run    4/10 (prove=0.328s verify=0.285s)
+    · run    5/10 (prove=0.321s verify=0.281s)
+    · run    6/10 (prove=0.324s verify=0.285s)
+    · run    7/10 (prove=0.326s verify=0.291s)
+    · run    8/10 (prove=0.321s verify=0.281s)
+    · run    9/10 (prove=0.323s verify=0.282s)
+    · run    10/10 (prove=0.326s verify=0.285s)
+    => prove  0.325±0.003s  (min=0.321, max=0.333)
+       verify 0.285±0.003s  (min=0.281, max=0.291)
+       size   805 B
+  [mode 2] 1 chain-proof of 1 steps per batch
+    · warmup 1/1 (0.323s prove)
+    · run    1/10 (prove=0.317s verify=0.282s)
+    · run    2/10 (prove=0.318s verify=0.286s)
+    · run    3/10 (prove=0.320s verify=0.279s)
+    · run    4/10 (prove=0.312s verify=0.283s)
+    · run    5/10 (prove=0.319s verify=0.283s)
+    · run    6/10 (prove=0.321s verify=0.282s)
+    · run    7/10 (prove=0.347s verify=0.295s)
+    · run    8/10 (prove=0.330s verify=0.291s)
+    · run    9/10 (prove=0.320s verify=0.285s)
+    · run    10/10 (prove=0.322s verify=0.284s)
+    => prove  0.323±0.009s  (min=0.312, max=0.347)
+       verify 0.285±0.004s  (min=0.279, max=0.295)
+       size   804 B
+
+=== N = 5    [1 warmup + 10 measured] ===
+  [mode 1] 5 independent step-proofs per batch
+    · warmup 1/1 (1.652s prove)
+    · run    1/10 (prove=1.639s verify=1.449s)
+    · run    2/10 (prove=1.634s verify=1.425s)
+    · run    3/10 (prove=1.752s verify=1.461s)
+    · run    4/10 (prove=1.692s verify=1.476s)
+    · run    5/10 (prove=1.625s verify=1.424s)
+    · run    6/10 (prove=1.665s verify=1.457s)
+    · run    7/10 (prove=1.653s verify=1.429s)
+    · run    8/10 (prove=1.609s verify=1.418s)
+    · run    9/10 (prove=1.633s verify=1.447s)
+    · run    10/10 (prove=1.691s verify=1.534s)
+    => prove  1.659±0.040s  (min=1.609, max=1.752)
+       verify 1.452±0.033s  (min=1.418, max=1.534)
+       size   4024 B
+  [mode 2] 1 chain-proof of 5 steps per batch
+    · warmup 1/1 (0.362s prove)
+    · run    1/10 (prove=0.345s verify=0.291s)
+    · run    2/10 (prove=0.328s verify=0.303s)
+    · run    3/10 (prove=0.326s verify=0.297s)
+    · run    4/10 (prove=0.340s verify=0.291s)
+    · run    5/10 (prove=0.351s verify=0.294s)
+    · run    6/10 (prove=0.336s verify=0.294s)
+    · run    7/10 (prove=0.341s verify=0.294s)
+    · run    8/10 (prove=0.333s verify=0.295s)
+    · run    9/10 (prove=0.332s verify=0.288s)
+    · run    10/10 (prove=0.330s verify=0.298s)
+    => prove  0.336±0.008s  (min=0.326, max=0.351)
+       verify 0.295±0.004s  (min=0.288, max=0.303)
+       size   805 B
+
+=== N = 10    [1 warmup + 10 measured] ===
+  [mode 1] 10 independent step-proofs per batch
+    · warmup 1/1 (3.351s prove)
+    · run    1/10 (prove=3.283s verify=2.898s)
+    · run    2/10 (prove=3.277s verify=2.864s)
+    · run    3/10 (prove=3.281s verify=2.872s)
+    · run    4/10 (prove=3.281s verify=2.859s)
+    · run    5/10 (prove=3.276s verify=2.874s)
+    · run    6/10 (prove=3.271s verify=2.859s)
+    · run    7/10 (prove=3.275s verify=2.851s)
+    · run    8/10 (prove=3.309s verify=2.898s)
+    · run    9/10 (prove=3.331s verify=2.929s)
+    · run    10/10 (prove=3.287s verify=2.880s)
+    => prove  3.287±0.018s  (min=3.271, max=3.331)
+       verify 2.879±0.023s  (min=2.851, max=2.929)
+       size   8050 B
+  [mode 2] 1 chain-proof of 10 steps per batch
+    · warmup 1/1 (0.337s prove)
+    · run    1/10 (prove=0.336s verify=0.287s)
+    · run    2/10 (prove=0.324s verify=0.284s)
+    · run    3/10 (prove=0.326s verify=0.284s)
+    · run    4/10 (prove=0.330s verify=0.286s)
+    · run    5/10 (prove=0.327s verify=0.287s)
+    · run    6/10 (prove=0.327s verify=0.286s)
+    · run    7/10 (prove=0.328s verify=0.287s)
+    · run    8/10 (prove=0.324s verify=0.285s)
+    · run    9/10 (prove=0.333s verify=0.290s)
+    · run    10/10 (prove=0.330s verify=0.283s)
+    => prove  0.328±0.004s  (min=0.324, max=0.336)
+       verify 0.286±0.002s  (min=0.283, max=0.290)
+       size   805 B
+
+=== N = 25    [1 warmup + 10 measured] ===
+  [mode 1] 25 independent step-proofs per batch
+    · warmup 1/1 (8.298s prove)
+    · run    1/10 (prove=8.177s verify=7.129s)
+    · run    2/10 (prove=8.200s verify=7.118s)
+    · run    3/10 (prove=8.217s verify=7.152s)
+    · run    4/10 (prove=8.142s verify=7.102s)
+    · run    5/10 (prove=8.155s verify=7.174s)
+    · run    6/10 (prove=8.198s verify=7.151s)
+    · run    7/10 (prove=8.202s verify=7.152s)
+    · run    8/10 (prove=8.172s verify=7.161s)
+    · run    9/10 (prove=8.164s verify=7.149s)
+    · run    10/10 (prove=8.354s verify=7.278s)
+    => prove  8.198±0.057s  (min=8.142, max=8.354)
+       verify 7.157±0.045s  (min=7.102, max=7.278)
+       size   20118 B
+  [mode 2] 1 chain-proof of 25 steps per batch
+    · warmup 1/1 (0.326s prove)
+    · run    1/10 (prove=0.326s verify=0.290s)
+    · run    2/10 (prove=0.336s verify=0.288s)
+    · run    3/10 (prove=0.323s verify=0.287s)
+    · run    4/10 (prove=0.328s verify=0.285s)
+    · run    5/10 (prove=0.330s verify=0.286s)
+    · run    6/10 (prove=0.333s verify=0.286s)
+    · run    7/10 (prove=0.327s verify=0.298s)
+    · run    8/10 (prove=0.336s verify=0.291s)
+    · run    9/10 (prove=0.332s verify=0.288s)
+    · run    10/10 (prove=0.326s verify=0.285s)
+    => prove  0.330±0.004s  (min=0.323, max=0.336)
+       verify 0.288±0.004s  (min=0.285, max=0.298)
+       size   805 B
+
+=== N = 50    [1 warmup + 10 measured] ===
+  [mode 1] 50 independent step-proofs per batch
+    · warmup 1/1 (16.662s prove)
+    · run    1/10 (prove=16.473s verify=14.348s)
+    · run    2/10 (prove=16.403s verify=14.316s)
+    · run    3/10 (prove=16.409s verify=14.305s)
+    · run    4/10 (prove=16.413s verify=14.270s)
+    · run    5/10 (prove=16.376s verify=14.277s)
+    · run    6/10 (prove=16.472s verify=14.359s)
+    · run    7/10 (prove=16.429s verify=14.350s)
+    · run    8/10 (prove=16.389s verify=14.317s)
+    · run    9/10 (prove=16.383s verify=14.320s)
+    · run    10/10 (prove=16.392s verify=14.320s)
+    => prove  16.414±0.033s  (min=16.376, max=16.473)
+       verify 14.318±0.028s  (min=14.270, max=14.359)
+       size   40242 B
+  [mode 2] 1 chain-proof of 50 steps per batch
+    · warmup 1/1 (0.324s prove)
+    · run    1/10 (prove=0.321s verify=0.287s)
+    · run    2/10 (prove=0.324s verify=0.284s)
+    · run    3/10 (prove=0.322s verify=0.291s)
+    · run    4/10 (prove=0.326s verify=0.286s)
+    · run    5/10 (prove=0.320s verify=0.290s)
+    · run    6/10 (prove=0.339s verify=0.291s)
+    · run    7/10 (prove=0.331s verify=0.297s)
+    · run    8/10 (prove=0.334s verify=0.296s)
+    · run    9/10 (prove=0.319s verify=0.281s)
+    · run    10/10 (prove=0.321s verify=0.290s)
+    => prove  0.326±0.006s  (min=0.319, max=0.339)
+       verify 0.290±0.005s  (min=0.281, max=0.297)
+       size   804 B
+
+=== N = 100    [1 warmup + 10 measured] ===
+  [mode 1] 100 independent step-proofs per batch
+    · warmup 1/1 (33.302s prove)
+    · run    1/10 (prove=32.828s verify=28.657s)
+    · run    2/10 (prove=33.028s verify=28.779s)
+    · run    3/10 (prove=35.726s verify=31.223s)
+    · run    4/10 (prove=36.549s verify=31.899s)
+    · run    5/10 (prove=36.229s verify=31.527s)
+    · run    6/10 (prove=36.079s verify=31.443s)
+    · run    7/10 (prove=36.011s verify=31.370s)
+    · run    8/10 (prove=35.781s verify=31.315s)
+    · run    9/10 (prove=36.093s verify=31.557s)
+    · run    10/10 (prove=36.192s verify=31.822s)
+    => prove  35.452±1.281s  (min=32.828, max=36.549)
+       verify 30.959±1.138s  (min=28.657, max=31.899)
+       size   80486 B
+  [mode 2] 1 chain-proof of 100 steps per batch
+    · warmup 1/1 (0.354s prove)
+    · run    1/10 (prove=0.353s verify=0.304s)
+    · run    2/10 (prove=0.353s verify=0.314s)
+    · run    3/10 (prove=0.354s verify=0.308s)
+    · run    4/10 (prove=0.346s verify=0.308s)
+    · run    5/10 (prove=0.356s verify=0.321s)
+    · run    6/10 (prove=0.359s verify=0.324s)
+    · run    7/10 (prove=0.361s verify=0.312s)
+    · run    8/10 (prove=0.359s verify=0.320s)
+    · run    9/10 (prove=0.359s verify=0.325s)
+    · run    10/10 (prove=0.357s verify=0.319s)
+    => prove  0.356±0.004s  (min=0.346, max=0.361)
+       verify 0.315±0.007s  (min=0.304, max=0.325)
+       size   805 B
+
+Results written to C:\Users\Barbi\Documents\Code\Zero-Knowledge-Recursive\results\benchmark.json
+Plots written to C:\Users\Barbi\Documents\Code\Zero-Knowledge-Recursive\results

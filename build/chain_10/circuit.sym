@@ -1,0 +1,14 @@
+1,1,0,main.x_final
+2,2,0,main.x_init
+3,3,0,main.c
+4,-1,0,main.x[0]
+5,4,0,main.x[1]
+6,5,0,main.x[2]
+7,6,0,main.x[3]
+8,7,0,main.x[4]
+9,8,0,main.x[5]
+10,9,0,main.x[6]
+11,10,0,main.x[7]
+12,11,0,main.x[8]
+13,12,0,main.x[9]
+14,-1,0,main.x[10]
