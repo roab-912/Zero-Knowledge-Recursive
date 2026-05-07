@@ -11,24 +11,34 @@ from pathlib import Path
 from typing import Callable, Iterable
 
 from .config import (
-    C, FIELD, LAYOUT, N_VALUES, RESULTS_DIR, WORK_DIR, X0,
+    C, FIELD, LAYOUT, MIMC_ROUNDS, N_VALUES, RESULTS_DIR, WORK_DIR, X0,
 )
 from .runner import Runner, SnarkjsError
 
 
 # ----------------------------------------------------------------------
-# Math reference
+# Math reference — must mirror `step.circom` / `chain.circom` exactly.
 # ----------------------------------------------------------------------
 
-def step(x: int, c: int = C, p: int = FIELD) -> int:
-    return (x * x + c) % p
+def step(
+    x: int, c: int = C, p: int = FIELD, rounds: int = MIMC_ROUNDS,
+) -> int:
+    """One state transition: K rounds of (t + c)^7 + c in the BN254 field."""
+    t = x % p
+    cm = c % p
+    for _ in range(rounds):
+        s = (t + cm) % p
+        t = (pow(s, 7, p) + cm) % p
+    return t
 
 
-def iterate(x0: int, n: int, c: int = C, p: int = FIELD) -> list[int]:
+def iterate(
+    x0: int, n: int, c: int = C, p: int = FIELD, rounds: int = MIMC_ROUNDS,
+) -> list[int]:
     """Return [x_0, x_1, ..., x_n] computed in the BN254 scalar field."""
     out = [x0 % p]
     for _ in range(n):
-        out.append(step(out[-1], c, p))
+        out.append(step(out[-1], c, p, rounds))
     return out
 
 

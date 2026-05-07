@@ -20,6 +20,15 @@ X0: int = 3        # public initial state
 C: int = 5         # constant added at each step
 FIELD: int = BN254_PRIME
 
+# Number of MiMC-style rounds applied per state transition. One round
+# costs 4 R1CS constraints (s^2, s^4, s^6, s^7), so a step has 4*K
+# constraints and a length-N chain has 4*K*N constraints.
+#
+# MUST match the K value used in `circuits/step.circom` and
+# `circuits/chain.circom`. Out-of-sync values silently break witness
+# generation in Mode 1 (the Python trace stops matching the circuit).
+MIMC_ROUNDS: int = 16
+
 # ----------------------------------------------------------------------
 # Benchmark parameters
 # ----------------------------------------------------------------------

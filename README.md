@@ -5,14 +5,21 @@ collapses from `O(N)` to `O(1)` when you replace **N independent proofs**
 of an iterated computation with **a single proof that compresses the whole
 chain**.
 
-The iterated computation is the toy recurrence
+The iterated computation is a MiMC-style recurrence
 
 ```
-x_{i+1} = x_i^2 + c   (mod p, BN254 scalar field)
+x_{i+1} = MiMC_K(x_i, c)
+        = (((... ((x_i + c)^7 + c) ...)^7 + c)^7 + c    // K rounds
+                                                  (mod p, BN254 scalar field)
 ```
 
-with `x_0` and `c` public. Cheap to encode in R1CS, cheap to iterate, and
-analogous to a state transition in a rollup.
+with `x_0` and `c` public. The `x^7` monomial is the standard MiMC S-box
+over BN254. Each round costs 4 quadratic R1CS constraints, so a single
+step compiles to `4·K` constraints and a length-`N` chain to `4·K·N`.
+We default to `K = 16` (64 constraints/step). Pushing K up makes the
+chain circuit grow faster, which exposes the prover's `O(M log M)` cost
+in Mode 2 — without that the chain is too small for any cryptographic
+work to be visible above Groth16's fixed setup overhead.
 
 ## Two benchmark modes
 
@@ -76,13 +83,21 @@ build/chain_50/
 build/chain_100/
 ```
 
-You can tweak the chain length by editing the `Chain(N)` argument on the
-`component main` line of `chain.circom`, or auto-generate one file per
-length with:
+You can tweak the chain length by editing the `Chain(N, K)` argument on
+the `component main` line of `chain.circom`, or auto-generate one file
+per length with:
 
 ```
 python -m src.gen_chain 1 5 10 25 50 100
 ```
+
+The number of MiMC rounds `K` is a second template parameter. The
+default `K = 16` is hard-coded in three places that **must stay in
+sync**: `circuits/step.circom`, `circuits/chain.circom`, and
+`MIMC_ROUNDS` in `src/config.py`. If you bump `K` (or the largest `N`)
+high enough that `4·K·N` exceeds the powers-of-tau ceremony size, you
+also need to redo the trusted setup with a larger `pot` file (e.g.
+`pot15` for up to `2^15 = 32768` constraints).
 
 ## Running the benchmark
 
